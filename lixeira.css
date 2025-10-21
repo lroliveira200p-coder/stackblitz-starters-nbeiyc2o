@@ -1,0 +1,92 @@
+
+.carousel {
+  border-radius: 14px;
+  overflow: hidden;
+  max-width: 800px;
+  margin: 2rem auto;
+  box-shadow: 0 8px 30px rgba(23,37,42,0.08);
+}
+
+.carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+  transition: transform 1.5s ease;
+}
+
+.carousel-inner img:hover {
+  transform: scale(1.05);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1) drop-shadow(0 0 5px rgba(0,0,0,0.5));
+}
+
+.reciclagem-section {
+  background: linear-gradient(180deg, #e8f5e9 0%, #f1f8e9 100%);
+  color: #1b4332;
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 3px solid #2e7d32;
+}
+
+.reciclagem-section .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.reciclagem-section .titulo {
+  font-size: 2.3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.reciclagem-section .texto {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.dados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.dado {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.dado:hover {
+  transform: scale(1.05);
+}
+
+.dado h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.citacao {
+  font-style: italic;
+  background: #c8e6c9;
+  border-left: 5px solid #388e3c;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.citacao span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1b4332;
+}
